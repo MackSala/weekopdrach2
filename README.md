@@ -700,4 +700,18 @@ Geen websitebestanden gewijzigd.
 m
 
 </details>
+
+<details>
+<summary>04-12-2026 11:36:32 (UTC+01:00) | Opslaan | MackSala | 1 gewijzigde bestanden (+1/−1)</summary>
+
+- **Uitgevoerd door:** MackSala
+- **Branch:** main
+- **Websitebestanden na deze actie:** 5
+- **Vorige opgeslagen versie:** [378393ec3a1682c1c542219cf4266cd8a3bc8ba7](https://github.com/MackSala/weekopdrach2/commit/378393ec3a1682c1c542219cf4266cd8a3bc8ba7)
+
+| Bestand | Wijziging | Toegevoegd | Verwijderd |
+| --- | --- | ---: | ---: |
+| index.html | Aangepast | 1 | 1 |
+
+</details>
 <!-- arhc-weblab:log:end -->
