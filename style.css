@@ -20,6 +20,9 @@ main {
 section {
     width: 100%;
 }
-
+.evenementen {
+    width: 70%;
+    background-color: pink;
+}
 
 }
