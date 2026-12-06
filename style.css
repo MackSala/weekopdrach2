@@ -24,5 +24,9 @@ section {
     width: 70%;
     background-color: pink;
 }
+aside {
+    width: 30%;
+    background-color: lightcoral;
+}
 
 }
