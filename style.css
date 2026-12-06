@@ -13,6 +13,7 @@ li{
     display: inline;
  margin-right: 10px;
  margin-left: 10px;
+}
 main {
     display: flex;
     flex-wrap: wrap;
