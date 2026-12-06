@@ -946,4 +946,22 @@ test
 opsommingsteken weg halen
 
 </details>
+
+<details>
+<summary>06-12-2026 19:57:31 (UTC+01:00) | Run | MackSala | 1 gewijzigde bestanden (+1/−0)</summary>
+
+- **Uitgevoerd door:** MackSala
+- **Branch:** main
+- **Websitebestanden na deze actie:** 5
+- **Vorige opgeslagen versie:** [25d2c59efeea5286526357a6e7b28951d2e6c883](https://github.com/MackSala/weekopdrach2/commit/25d2c59efeea5286526357a6e7b28951d2e6c883)
+
+| Bestand | Wijziging | Toegevoegd | Verwijderd |
+| --- | --- | ---: | ---: |
+| style.css | Aangepast | 1 | 0 |
+
+**Verwachting voor Run**
+
+menu naast erkaar
+
+</details>
 <!-- arhc-weblab:log:end -->
