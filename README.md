@@ -1297,4 +1297,18 @@ Geen websitebestanden gewijzigd.
 nu echt goed
 
 </details>
+
+<details>
+<summary>06-12-2026 20:58:51 (UTC+01:00) | Opslaan | MackSala | 1 gewijzigde bestanden (+5/−4)</summary>
+
+- **Uitgevoerd door:** MackSala
+- **Branch:** main
+- **Websitebestanden na deze actie:** 5
+- **Vorige opgeslagen versie:** [371646b86b0d71618b90a97dda1d4884bbe6b23f](https://github.com/MackSala/weekopdrach2/commit/371646b86b0d71618b90a97dda1d4884bbe6b23f)
+
+| Bestand | Wijziging | Toegevoegd | Verwijderd |
+| --- | --- | ---: | ---: |
+| index.html | Aangepast | 5 | 4 |
+
+</details>
 <!-- arhc-weblab:log:end -->
