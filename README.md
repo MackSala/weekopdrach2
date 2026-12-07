@@ -1403,4 +1403,22 @@ plaatjes naast elkaar
 | index.html | Aangepast | 2 | 2 |
 
 </details>
+
+<details>
+<summary>07-12-2026 11:38:04 (UTC+01:00) | Run | MackSala | 1 gewijzigde bestanden (+0/−4)</summary>
+
+- **Uitgevoerd door:** MackSala
+- **Branch:** main
+- **Websitebestanden na deze actie:** 5
+- **Vorige opgeslagen versie:** [5407c80bdca90540d6f6114e44291b0dc3057dc4](https://github.com/MackSala/weekopdrach2/commit/5407c80bdca90540d6f6114e44291b0dc3057dc4)
+
+| Bestand | Wijziging | Toegevoegd | Verwijderd |
+| --- | --- | ---: | ---: |
+| index.html | Aangepast | 0 | 4 |
+
+**Verwachting voor Run**
+
+plaatjes naast elkaar - testen en fixen
+
+</details>
 <!-- arhc-weblab:log:end -->
